@@ -1,0 +1,77 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Nguyễn Văn Admin",
+      "username": "admin",
+      "password": "123",
+      "role": "admin"
+    },
+    {
+      "id": "u2",
+      "name": "Trần Thị Khách",
+      "username": "user1",
+      "password": "123",
+      "role": "user"
+    },
+    {
+      "id": "u3",
+      "name": "Lê Văn Người Mua",
+      "username": "user2",
+      "password": "123",
+      "role": "user"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Laptop Dell XPS 13",
+      "description": "Laptop mỏng nhẹ, hiệu năng cao, phù hợp cho dân văn phòng",
+      "price": 32000000,
+      "stock": 4,
+      "imgURL": "https://cdn.mediamart.vn/images/product/laptop-dell-xps-13-9340-hxrgt_a27d7994.webp",
+      "createdBy": "u1",
+      "createdAt": "2024-07-01T09:00:00.000Z"
+    },
+    {
+      "id": "p2",
+      "name": "Điện thoại iPhone 15 Pro",
+      "description": "Điện thoại flagship của Apple, chip A17 Bionic",
+      "price": 35000000,
+      "stock": 2,
+      "imgURL": "https://cdn.mediamart.vn/images/product/laptop-dell-xps-13-9340-hxrgt_a27d7994.webp",
+      "createdBy": "u1",
+      "createdAt": "2024-07-02T10:30:00.000Z"
+    },
+    {
+      "id": "p3",
+      "name": "Chuột Logitech MX Master 3S",
+      "description": "Chuột không dây cao cấp, pin trâu, hỗ trợ đa thiết bị",
+      "price": 2500000,
+      "stock": 15,
+      "imgURL": "https://cdn.mediamart.vn/images/product/laptop-dell-xps-13-9340-hxrgt_a27d7994.webp",
+      "createdBy": "u1",
+      "createdAt": "2024-07-03T14:00:00.000Z"
+    },
+    {
+      "id": "p4",
+      "name": "Bàn phím cơ Keychron K2",
+      "description": "Bàn phím cơ gọn nhẹ, switch Gateron Brown, kết nối Bluetooth",
+      "price": 2200000,
+      "stock": 12,
+      "imgURL": "https://cdn.mediamart.vn/images/product/laptop-dell-xps-13-9340-hxrgt_a27d7994.webp",
+      "createdBy": "u1",
+      "createdAt": "2024-07-04T09:15:00.000Z"
+    },
+    {
+      "createdBy": "u1",
+      "imgURL": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5kdbcwat_eicqsEPKdKjbk86AmMR8MaFJxAGSxnJZLiQ_vRwJQ-ClFa2G_aX26PbLllXgjeuWslwh_3OD2FwOFpZ7rh6TiCzSzhWo26Jh",
+      "stock": "2",
+      "price": 4000000,
+      "description": "Manga",
+      "name": "One Piece",
+      "id": "OPOoj41"
+    }
+  ],
+  "orders": []
+}
